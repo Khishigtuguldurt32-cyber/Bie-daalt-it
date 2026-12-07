@@ -1,0 +1,50 @@
+<html>
+    <head>
+<style>
+    body{
+        background-color: paleturquoise;
+    }
+     sec1{
+             height: 450px;
+                width: 450px;
+                border: 5px black solid;
+                padding-bottom: 50px;
+                padding-left: 50px;
+                padding-right: 50px;
+                padding-top: 50px;
+                
+                
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+</style>
+    </head>
+    <body>
+        <div class="sec1">
+        2. Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.
+        <input type="number" id="too">
+        <button onclick="e()">click</button>
+                <ul>
+ <li><a href="index.html">bie daalt1</a></li>
+  <li><a href="bie daalt 2.html">bie daalt2</a></li>
+    <li><a href="bie daalt 3.html">bie daalt3</a></li>
+          </ul>
+        <p id="demo"></p>
+        <script>
+            function e(){
+                var b,i=1,s=0;
+                b=document.getElementById("too").value;
+                  b=Number(b);
+                  i=Number(1);
+                  s=Number(0);
+                while(i<=b){
+                    s=s+i;
+                    i++
+                }
+                  document.getElementById("demo").innerHTML=(s);
+            }
+        </script>
+        </div>
+</html>

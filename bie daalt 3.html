@@ -1,0 +1,49 @@
+<html>
+    <head>
+ <style>
+   body{
+    background-color: palegreen;
+   }
+       sec1{
+             height: 450px;
+                width: 450px;
+                border: 5px black solid;
+                padding-bottom: 50px;
+                padding-left: 50px;
+                padding-right: 50px;
+                padding-top: 50px;
+                
+                
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+ </style>
+    </head>
+    <body>
+        <div class="sec1">
+        3. Гараас k бүхэл тоо өгөгдсөн бол оронг тоол. /458 → 3, 45698→ 5/
+        <input type="number" id="too">
+        <button onclick="e()">Check</button>
+                <ul>
+ <li><a href="index.html">bie daalt1</a></li>
+  <li><a href="bie daalt 2.html">bie daalt2</a></li>
+    <li><a href="bie daalt 3.html">bie daalt3</a></li>
+          </ul>
+        <p id="demo"></p>
+        <script>
+            function e(){
+                var k,b,count=0;
+                k=document.getElementById("too").value;
+                while(k!=0){
+                    b=k%10;
+                    k=(k-b)/10;
+                    count++            
+                }
+                document.getElementById("demo").innerHTML=(count);
+            }
+        </script>
+        </div>
+    </body>
+</html>

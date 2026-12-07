@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <style>
+        body{
+            background-color: palevioletred;                
+        }
+        sec1{
+             height: 450px;
+                width: 450px;
+                border: 5px black solid;
+                padding-bottom: 50px;
+                padding-left: 50px;
+                padding-right: 50px;
+                padding-top: 50px;
+                
+                
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="sec1">
+        1. Гараас өгөгдсөн бүхэл тоо 28-тай тэнцүү эсэхийг ол. 
+        <input type="number" id="too">
+        <button onclick="e()">check</button>
+          <ul>
+ <li><a href="index.html">bie daalt1</a></li>
+  <li><a href="bie daalt 2.html">bie daalt2</a></li>
+    <li><a href="bie daalt 3.html">bie daalt3</a></li>
+          </ul>
+        <p id="demo"></p>
+        <script>
+            function e(){
+                var a;
+                a=document.getElementById("too").value;
+                if(a==28){
+                    document.getElementById("demo").innerHTML="yes";
+                }
+                else{
+                    document.getElementById("demo").innerHTML="no";
+                }
+            }
+        </script>
+        </div>
+    </body>
+</html>
